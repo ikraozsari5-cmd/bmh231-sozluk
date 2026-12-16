@@ -118,5 +118,85 @@
     "hafta": 9,
     "tanim": "Kullanıcı arayüzleri ve tek sayfa uygulamaları geliştirmek için kullanılan JavaScript tabanlı frontend framework'üdür. Bileşen yapısıyla çalışır.",
     "ornek": "Sayfadaki kartları ve menüleri tekrar kullanılabilen küçük parçalar halinde oluşturmaya benzer."
+  },
+  {
+    "id": 16,
+    "terim": "CSR",
+    "ingilizce": "Client-Side Rendering",
+    "hafta": 10,
+    "tanim": "Web sayfasının içeriğinin sunucuda değil, tarayıcıya gelen JavaScript kodlarıyla kullanıcının cihazında oluşturulmasıdır.",
+    "ornek": "Hazır pişmiş yemek yerine malzemeleri alıp mutfakta kendin birleştirmeye benzer."
+  },
+  {
+    "id": 17,
+    "terim": "SSR",
+    "ingilizce": "Server-Side Rendering",
+    "hafta": 10,
+    "tanim": "Sayfa her istendiğinde HTML kodunun sunucu tarafında hazırlanıp tarayıcıya hazır şekilde gönderilmesidir.",
+    "ornek": "Restoranda sipariş verdiğinde yemeğin mutfakta tamamen pişirilip önüne hazır tabakta gelmesi gibidir."
+  },
+  {
+    "id": 18,
+    "terim": "Meta-Framework",
+    "ingilizce": "Meta-Framework",
+    "hafta": 10,
+    "tanim": "React veya Vue gibi arayüz kütüphanelerinin üzerine kurulan; sayfa yönlendirme ve sunucu taraflı render gibi özellikleri hazır sunan gelişmiş çatıdır.",
+    "ornek": "Standart bir arabanın üzerine navigasyon, otomatik park ve güvenlik paketlerinin fabrikadan eklenmiş hali gibidir."
+  },
+  {
+    "id": 19,
+    "terim": "Backend",
+    "ingilizce": "Backend",
+    "hafta": 11,
+    "tanim": "Kullanıcının ekranda doğrudan görmediği; veri işleme, kimlik doğrulama ve veritabanı işlemlerinin yürütüldüğü sunucu tarafıdır.",
+    "ornek": "Restoranda müşterilerin görmediği ama tüm siparişlerin hazırlanıp yönetildiği mutfak kısmına benzer."
+  },
+  {
+    "id": 20,
+    "terim": "Veritabanı",
+    "ingilizce": "Database",
+    "hafta": 11,
+    "tanim": "Kullanıcı bilgileri, ürünler veya içerikler gibi verilerin kalıcı, güvenli ve düzenli olarak saklandığı sistemdir.",
+    "ornek": "Aranan her dosyanın raflara etiketlenerek düzenli biçimde yerleştirildiği büyük bir arşiv odası gibidir."
+  },
+  {
+    "id": 21,
+    "terim": "REST API",
+    "ingilizce": "Representational State Transfer API",
+    "hafta": 11,
+    "tanim": "HTTP isteklerini kullanarak istemci ile sunucu arasında veri alışverişi sağlayan standart iletişim yapısıdır.",
+    "ornek": "Belirli kurallar çerçevesinde sipariş alıp mutfağa ileten ve sonucu masaya getiren standart servis düzeni gibidir."
+  },
+  {
+    "id": 22,
+    "terim": "Git",
+    "ingilizce": "Git",
+    "hafta": 4,
+    "tanim": "Kod dosyalarında yapılan değişiklikleri adım adım takip eden ve istendiğinde eski sürümlere dönmeyi sağlayan sürüm kontrol sistemidir.",
+    "ornek": "Yazdığın bir ödevin her taslağını tarih atarak saklayan ve yanlış yaptığında eski haline döndüren akıllı defter gibidir."
+  },
+  {
+    "id": 23,
+    "terim": "Responsive Tasarım",
+    "ingilizce": "Responsive Web Design",
+    "hafta": 5,
+    "tanim": "Web sayfasının telefon, tablet ve bilgisayar gibi farklı ekran boyutlarına göre düzenini otomatik uyarlamasıdır.",
+    "ornek": "İçine konulduğu bardağın veya sürahinin şeklini alan su gibidir."
+  },
+  {
+    "id": 24,
+    "terim": "Asenkron",
+    "ingilizce": "Asynchronous",
+    "hafta": 7,
+    "tanim": "Uzun süren bir işlemin bitmesini beklemeden diğer işlemlere aynı anda devam edilebilmesi yöntemidir.",
+    "ornek": "Çamaşır makinesini çalıştırdıktan sonra bitmesini başında beklemeden gidip kahve yapmaya benzer."
+  },
+  {
+    "id": 25,
+    "terim": "Bileşen",
+    "ingilizce": "Component",
+    "hafta": 9,
+    "tanim": "Web arayüzündeki kart, düğme veya menü gibi tekrar tekrar kullanılabilen bağımsız küçük parçalardır.",
+    "ornek": "Farklı yapılar kurarken aynı kalıptaki lego parçalarını tekrar kullanmaya benzer."
   }
 ]
