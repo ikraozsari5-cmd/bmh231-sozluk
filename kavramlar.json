@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "terim": "HTTP",
+    "ingilizce": "Hypertext Transfer Protocol",
+    "hafta": 3,
+    "tanim": "Tarayıcı ile sunucunun veri alışverişi yaparken kullandığı konuşma kuralıdır. İstek ve yanıt mantığıyla çalışır.",
+    "ornek": "Tarayıcının sunucudan sayfa istemesi ve sunucunun sayfayı geri göndermesi bu kurala dayanır."
+  },
+  {
+    "id": 2,
+    "terim": "HTTPS",
+    "ingilizce": "Hypertext Transfer Protocol Secure",
+    "hafta": 3,
+    "tanim": "HTTP iletişimini şifreleyerek güvenli hale getiren protokoldür. Verilerin yolda okunmasını ve değiştirilmesini zorlaştırır.",
+    "ornek": "Açık kartpostal yerine kapalı zarfla mesaj göndermeye benzer."
+  },
+  {
+    "id": 3,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "Yazdığımız site isimlerini bilgisayarların kullandığı IP adreslerine çevirir. Sayesinde sayısal adresleri ezberlememize gerek kalmaz.",
+    "ornek": "İsme bakıp telefon numarasını bulduğumuz rehber gibidir."
+  },
+  {
+    "id": 4,
+    "terim": "URL",
+    "ingilizce": "Uniform Resource Locator",
+    "hafta": 3,
+    "tanim": "Bir web sayfasının veya kaynağın internetteki açık adresidir. Protokol, alan adı ve sayfa yolu gibi kısımlardan oluşur.",
+    "ornek": "Haritada gideceğiniz yerin tam adresi gibidir."
+  },
+  {
+    "id": 5,
+    "terim": "Depo",
+    "ingilizce": "Repository",
+    "hafta": 4,
+    "tanim": "Bir projenin dosyalarını ve tüm değişiklik geçmişini tutan alandır. Hem bilgisayarda (yerel) hem GitHub'da (uzak) bulunabilir.",
+    "ornek": "Projenin tüm sürümlerinin saklandığı klasör veya bulut alanı gibidir."
+  },
+  {
+    "id": 6,
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Projedeki belirli değişikliklerin kısa bir notla kaydedilmiş halidir. Geçmişte yapılan adımları takip etmeyi sağlar.",
+    "ornek": "Oyunda önemli bir yerden önce kayıt noktası almak gibidir."
+  },
+  {
+    "id": 7,
+    "terim": "HTML",
+    "ingilizce": "HyperText Markup Language",
+    "hafta": 5,
+    "tanim": "Web sayfasının iskeletini ve içeriğini oluşturan işaretleme dilidir. Başlık, paragraf, liste ve düğme gibi yapıları tanımlar.",
+    "ornek": "Bir evin odalarını ve duvar yapısını belirlemek gibidir."
+  },
+  {
+    "id": 8,
+    "terim": "CSS",
+    "ingilizce": "Cascading Style Sheets",
+    "hafta": 5,
+    "tanim": "Web sayfasının görünümünü ve yerleşimini düzenleyen dildir. Renk, yazı tipi, boşluk ve hizalama gibi ayarları belirler.",
+    "ornek": "Evin duvarlarını boyamak ve eşyaları yerleştirmek gibidir."
+  },
+  {
+    "id": 9,
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 6,
+    "tanim": "Tarayıcının HTML kodundan oluşturduğu sayfa ağacıdır. JavaScript ile sayfadaki öğelere ulaşıp onları değiştirmeyi sağlar.",
+    "ornek": "Sayfadaki etiketlerin ağaç şeklinde düzenlenmiş hali gibidir."
+  },
+  {
+    "id": 10,
+    "terim": "JavaScript",
+    "ingilizce": "JavaScript",
+    "hafta": 6,
+    "tanim": "Web sayfalarına etkileşim ve davranış kazandıran programlama dilidir. Tıklamalara tepki verme ve içeriği değiştirme gibi işler yapar.",
+    "ornek": "Düğmeye basınca açılır pencere göstermek veya sayfadaki yazıyı değiştirmek gibidir."
+  },
+  {
+    "id": 11,
+    "terim": "Senkron",
+    "ingilizce": "Synchronous",
+    "hafta": 7,
+    "tanim": "İşlemlerin sırayla, bir önceki bitmeden sonrakine geçmeden yapılmasıdır. Bekleme gerektiren işlerde akışı durdurabilir.",
+    "ornek": "Tek kasada sıranın önünüzdeki kişinin işlemi bitince gelmesi gibidir."
+  },
+  {
+    "id": 12,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Verileri düzenli ve okunabilir biçimde saklamaya ve taşımaya yarayan metin formatıdır. Anahtar-değer yapısını kullanır.",
+    "ornek": "Bilgilerin düzenli etiketlerle sıralandığı veri listesi gibidir."
+  },
+  {
+    "id": 13,
+    "terim": "API",
+    "ingilizce": "Application Programming Interface",
+    "hafta": 7,
+    "tanim": "İki yazılımın birbirine veri gönderip istek yapmasını sağlayan arayüzdür. Aradaki iletişimi düzenli kurallara bağlar.",
+    "ornek": "Müşteri ile mutfak arasında siparişi ve tabağı taşıyan garson gibidir."
+  },
+  {
+    "id": 14,
+    "terim": "Framework",
+    "ingilizce": "Framework",
+    "hafta": 9,
+    "tanim": "Uygulama geliştirirken hazır yapı, kurallar ve araçlar sunan yazılım çatısıdır. Kod yazmayı düzenler ve hızlandırır.",
+    "ornek": "Evi sıfırdan tuğla döşeyerek değil, hazır kolon ve kalıplarla kurmaya benzer."
+  },
+  {
+    "id": 15,
+    "terim": "Vue",
+    "ingilizce": "Vue.js",
+    "hafta": 9,
+    "tanim": "Kullanıcı arayüzleri ve tek sayfa uygulamaları geliştirmek için kullanılan JavaScript tabanlı frontend framework'üdür. Bileşen yapısıyla çalışır.",
+    "ornek": "Sayfadaki kartları ve menüleri tekrar kullanılabilen küçük parçalar halinde oluşturmaya benzer."
+  }
+]
